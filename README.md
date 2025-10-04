@@ -10,7 +10,7 @@
 ![AR Wardrobe Header](assets/Sample-Image7.png)
 ![AR Wardrobe Header](assets/Sample-Image8.png)
 
-AR Wardrobe is a web-based platform designed to revolutionize the retail experience with augmented reality (AR), machine learning (ML), and computer vision. This website demonstrates the concept by offering a user-friendly interface, responsive design, and a preview of the virtual try-on functionality.
+AR Wardrobe is a web-based platform designed to revolutionize the retail experience with augmented reality (AR), machine learning (ML), and computer vision. This website demonstrates the concept by offering a user-friendly interface, responsive design, and a preview of the virtual try on functionality.
 
 ---
 
