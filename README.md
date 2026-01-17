@@ -98,5 +98,6 @@ This video showcases the revolutionary features of AR Wardrobe, a cutting-edge s
 This video underscores how AR Wardrobe eliminates the need for physical fitting rooms, addressing hygiene concerns, saving time, and providing a scalable solution for retailers of all sizes. Perfect for modern, contactless shopping in a post-pandemic world.
 
 ### Video Link:
+This Project was a part of the Internal SIH'24
 
 [Watch AR Wardrobe Video](./AR%20Wardrobe.mp4)
